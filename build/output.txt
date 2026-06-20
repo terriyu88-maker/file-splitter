@@ -1,0 +1,11 @@
+Line 5: You can use this file to test the split_file program.
+Line 6: 你可以使用这个文件来测试 split_file 程序。
+Line 7: Try extracting lines 3 to 7.
+Line 8: 尝试提取第 3 行到第 7 行。
+Line 9: The tool should preserve all characters.
+Line 10: 工具应该保留所有字符。
+Line 11: Including Chinese characters.
+Line 12: 包括中文字符。
+Line 13: And special symbols: @#$%^&*()
+Line 14: 以及特殊符号：@#$%^&*()
+Line 15: Numbers: 1234567890
